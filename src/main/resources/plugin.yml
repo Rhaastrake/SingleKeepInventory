@@ -1,0 +1,12 @@
+name: SingleKeepInventory
+main: com.michelegarofalo.singlekeepinventory.Main
+version: 1.0
+api-version: 1.13
+commands:
+  keepinv:
+    description: Attiva/disattiva keepinventory per un singolo giocatore
+    usage: /keepinv <player>
+permissions:
+  keepinv.use:
+    description: Permesso per usare /keepinv
+    default: op
